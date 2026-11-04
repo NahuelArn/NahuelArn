@@ -1,4 +1,4 @@
-<h5>Analista TIC </h5>
+<h5>Analista ATIC </h5>
 
 
 <h2 align="center">Primer año Licenciatura en Sistemas</h2>
